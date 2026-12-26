@@ -35,7 +35,7 @@
 
 ## 📋 Requirements
 
-- **Typewriter** `0.9.0-beta-177` (with PacketEvents, which Typewriter already requires; the inspection particles are sent through it)
+- **Typewriter** `0.9.0-beta-178` (with PacketEvents, which Typewriter already requires; the inspection particles are sent through it)
 - **Paper** (no Folia support is promised)
 - Optional: BlueMap, for the map layers
 

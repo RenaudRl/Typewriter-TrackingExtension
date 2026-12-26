@@ -10,7 +10,7 @@ plugins {
 }
 
 group = "btcrenaud"
-version = "0.0.11"
+version = "0.0.12"
 
 base {
     archivesName.set("TrackingExtension")
@@ -34,7 +34,7 @@ typewriter {
         name = "Tracking"
         shortDescription = "Player tracking system with BlueMap integration"
         description = """Typewriter extension module providing additional entries for the Typewriter plugin ecosystem. Supports Paper and Folia server platforms with full feature parity. This module extends the core functionality with specialized entries. Compatible with the official Typewriter engine and designed for standalone use."""
-        engineVersion = "0.9.0-beta-177"
+        engineVersion = "0.9.0-beta-178"
         channel = com.typewritermc.moduleplugin.ReleaseChannel.BETA
         paper()
     }
